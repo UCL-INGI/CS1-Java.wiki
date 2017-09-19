@@ -3,16 +3,16 @@ La pluspart des fichiers présents dans les différentes tâches sont automatiqu
 
 ## Fichiers concernés
 Nous listons ici les fichiers placés automatiquement dans les tâches ainsi que leur originaux. 
-* Runner.java
+    * Runner.java
 * Original : `utilities/Runner.java`
 * Tâche : `my_task/src/Runner.java`
-* Run script
+    * Run script
 * Original : `utilities/run.py`
 * Tâche : `my_task/run`
-* Translator.java
+    * Translator.java
 * Original : `utilities/Translations/Translator.java`
 * Tâche : `my_task/student/Translations/Translator.java`
-* FunctionHelper.java (uniquement pour les Missions 3, 4 et 5).
+    * FunctionHelper.java (uniquement pour les Missions 3, 4 et 5).
 * Original : 'utilities/FunctionHelper.java'
 * Tâche : `my_task/src/librairies/FunctionHelper.java`
 
