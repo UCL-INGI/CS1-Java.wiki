@@ -7,3 +7,4 @@
 * [[Rédiger l'énoncé de l'exercice]]
 * [[Publier des exercices]]
 * [[Trucs et astuces]]
+* [[Internationalisation des exercices]]
