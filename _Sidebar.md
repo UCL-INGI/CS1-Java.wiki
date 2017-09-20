@@ -7,3 +7,4 @@
 * [[Publier des exercices]]
 * [[Trucs et astuces]]
 * [[Internationalisation des exercices]]
+* [[Mettre à jour les fichiers génériques des tâches]]
