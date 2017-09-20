@@ -2,6 +2,7 @@
 * [[Introduction]]
 * [[Suivez le guide]]
 * [[JUnit]]
+* [[Technique de test : le Mocking]]
 * [[Conventions utilisées]]
 * [[Rédiger l'énoncé de l'exercice]]
 * [[Publier des exercices]]
