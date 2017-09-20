@@ -1,4 +1,4 @@
-Bienvenue sur le Wiki des exercices INGInious du cours de java LFSAB1401/LSINF1101. Ce wiki contient des explications sur la façon dont sont créés ces exercices et des explications qui vous permettront de soumettre les vôtres.
+Bienvenue sur le Wiki des exercices INGInious d'introduction à Java. Ce wiki contient des explications sur la façon dont sont créés ces exercices et des explications qui vous permettront de soumettre les vôtres.
 
 Voici la table des matières: 
 
