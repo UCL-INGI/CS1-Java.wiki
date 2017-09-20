@@ -10,3 +10,4 @@ Voici la table des matières:
 * [[Publier des exercices]]
 * [[Trucs et astuces]]
 * [[Internationalisation des exercices]]
+* [[Mettre à jour des fichiers génériques dans toutes les tâches]]
