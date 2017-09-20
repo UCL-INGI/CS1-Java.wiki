@@ -5,7 +5,7 @@ Ce manuel vous permettra de comprendre de quelle manière ont été rédigés le
 
 Pour corriger un exercice, INGInious va démarrer ce que l'on appelle un *container*. Cela correspond à une sous-machine virtuelle, permettant d'exécuter du code, comme sur un ordinateur à part. La correction de l'exercice INGInious se fait donc en récupérant le code écrit par l'étudiant et en l'insérant dans la méthode/classe qu'il a dû compléter. Ensuite, le container exécute le programme Java comme n'importe quel ordinateur. Le programme que le container exécute correspond à la suite de tests qui a été écrite par l'équipe enseignante ou encore par les étudiants qui auront lu ce manuel.
 
-Même si en pratique, rien ne l'y oblige, pour le cours de LFSAB1401/SINF1101, les tests unitaires sont en général écrits avec la librairie `JUnit`, qui permet d'écrire des tests avec des méthodes simples à comprendre.
+Même si en pratique, rien ne l'y oblige, les tests unitaires sont en général écrits avec la librairie `JUnit`, qui permet d'écrire des tests avec des méthodes simples à comprendre.
 
 Ce manuel abordera plusieurs bonnes pratiques en Java pour écrire des classes de tests ainsi que la façon d'intégrer ces classes de test avec INGInious. En effet, pour que le travail soit le plus simple possible, il sera important de respecter certaines conventions, par exemple pour le nom des fichiers, pour les valeurs de retour de certaines fonctions ou encore pour l'affichage des erreurs sur INGInious. Personne n'est obligé de suivre ces conventions, mais nous les avons établies pour que vous ayez plus facile à publier de nouveaux exercices.
 
