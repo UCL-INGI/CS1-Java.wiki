@@ -6,5 +6,6 @@
 * [[Rédiger l'énoncé de l'exercice]]
 * [[Publier des exercices]]
 * [[Trucs et astuces]]
+* [[Structure des tâches]]
 * [[Internationalisation des exercices]]
 * [[Mettre à jour les fichiers génériques des tâches]]
