@@ -1,5 +1,5 @@
 # Mettre à jour les tâches.
-La pluspart des fichiers présents dans les différentes tâches sont automatiquement placés (copiés) dans les tâches par le script `utilities/update_tasks.sh`. Cela permet d'avoir des version de base de fichier en cas de modification à faire puis de les transmettres automatiquement dans toutes les tâches. Il ne faut donc pas modifier les fichiers listés dans la section `Fichiers concernés` depuis dans les tâches mais bien les modifier l'original. Attention tout de même à garder les compatibilité avec les tâches actuelles en cas de changement.
+La plupart des fichiers présents dans les différentes tâches sont automatiquement placés (copiés) dans les tâches par le script `utilities/update_tasks.sh`. Cela permet d'avoir des version de base de fichier en cas de modification à faire puis de les transmettres automatiquement dans toutes les tâches. Il ne faut donc pas modifier les fichiers listés dans la section `Fichiers concernés` depuis dans les tâches mais bien les modifier l'original. Attention tout de même à garder les compatibilité avec les tâches actuelles en cas de changement.
 
 ## Fichiers concernés
 Nous listons ici les fichiers placés automatiquement dans les tâches ainsi que leur originaux. 
