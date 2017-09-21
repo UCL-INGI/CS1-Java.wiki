@@ -88,18 +88,24 @@ Ceci permettra de disposer de la fonction `_()` qui s'occupera de retourner la t
 	* Ajouter votre tâche dans `utilities/update_tasks.sh` et exécuter ce script qui s'occupera de copier pour vous le fichier `Translator.java` au bon endroit. 
 
 3) Afin de rendre votre exercice compatible avec les traductions, vous devez 'tagger' tous les Strings de feedback qui peuvent être traduits avec `_("blabla")`.
-Par exemple, si vous avez : `String s = "Bonjour"`, modifiez le comme suit : `String s = _("Bonjour")`.
+Par exemple, si vous avez `String s = "Bonjour"`, modifiez le comme suit `String s = _("Bonjour")`.
 
-4) Afin de minimiser le nombre de String à traduire et faciliter la traduction, on utilise `MessageFormat.format()`. Ceci permet d'éviter la concaténation de Strings et d'avoir des traduction de meilleur qualitées (car on impose pas de tournure de phrases). Ainsi plutôt que de faire par exemle : 
-`String s = _("Le nombre ") + n + _(" est pair");`
-on utilisera MessageFormat comme suit : 
-`String s = MessageFormat.format(_("Le nombre {0} est pair"), n)`. 
+4) Afin de minimiser le nombre de String à traduire et faciliter la traduction, on utilise `MessageFormat.format()`. Ceci permet d'éviter la concaténation de Strings et d'avoir des traduction de meilleur qualitées (car on impose pas de tournure de phrases). Ainsi plutôt que de faire par exemle
 
-    **Cas particuliers et conseils** :
-* Si vous utilisez des quotes `'`, il faut en placer 2 si on utilise MessageFormat.format(). Par exemple il faut faire : `MessageFormat.format(_("L''entier"))`. Le résultat donnera : `L'entier`
+        int n = 4;
+        String s = _("Le nombre ") + n + _(" est pair");
+
+    on utilisera MessageFormat comme suit
+
+        int n = 4;
+        String s = MessageFormat.format(_("Le nombre {0} est pair"), n);
+
+
+**Cas particuliers et conseils** :
+* Si vous utilisez des quotes `'`, il faut en placer 2 si on utilise MessageFormat.format(). Par exemple il faut faire `MessageFormat.format(_("L''entier"))`, ce qui donnera comme résultat `L'entier`
 * Si vous utiliser des nombres >999 dans `MessageFormat.format()`, il faut utiliser `{0,number,#}` à la place de `{0}`. Car sinon le nombre s'affichera avec des virgules.
-* Lorsque xgettext (l'utilitaire qui construit le fichier .pot) recherche les `_()` dans les fichiers, le code n'est pas exécuté. Il ne faut donc JAMAIS faire `_(str + "bonjour")` mais plutôt : `str + _("bonjour")`.
-* Il faut essayer de garder un nombre minimum de Strings différents. Cela afin de faciliter la traduction et de garder des fichiers de traductions légers. Par exemple, si vous avez le String `_("La condition 5 > 3")` et un String  `_("La condition 5 < 3")`, transformez les comme suit : 
+* Lorsque xgettext (l'utilitaire qui construit le fichier .pot) recherche les `_()` dans les fichiers, le code n'est pas exécuté. Il ne faut donc JAMAIS faire `_(str + "bonjour")` mais plutôt `str + _("bonjour")`.
+* Il faut essayer de garder un nombre minimum de Strings différents. Cela afin de faciliter la traduction et de garder des fichiers de traductions légers. Par exemple, si vous avez le String `_("La condition 5 > 3")` et un String  `_("La condition 5 < 3")`, transformez les comme suit 
 	`MessageFormat.format(_("La condition 5 {0} 3"), ">")`.
 * Faites attention à l'orthographe et à la ponctuation dans les chaines sources des fichiers Java. Modifier une chaine source implique de perdre les traductions pour cette chaine et ce, pour toutes les langues. 
 * MessageFormat.format() peut provoquer des exceptions si les `{}` sont mal définies ou mal traduites depuis Weblate.
