@@ -13,7 +13,7 @@ Nous listons ici les fichiers placés automatiquement dans les tâches ainsi que
     * Original : `utilities/Translations/Translator.java`
     * Tâche : `my_task/student/Translations/Translator.java`
 * FunctionHelper.java (uniquement pour les Missions 3, 4 et 5).
-    * Original : 'utilities/FunctionHelper.java'
+    * Original : `utilities/FunctionHelper.java`
     * Tâche : `my_task/src/librairies/FunctionHelper.java`
 
 ## Tâches concernées
