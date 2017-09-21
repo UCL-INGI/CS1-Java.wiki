@@ -1,5 +1,5 @@
 # Weblate
-Nous utilisons Weblate (https://weblate.info.ucl.ac.be) pour la effectuer et gérer les traductions des exercies tâches. Weblate est une application permettant à n'importe qui d'effectuer les traducitons des exercies en toute simplicité même sans conaissances en informatique. 
+Nous utilisons Weblate (https://weblate.info.ucl.ac.be) pour la effectuer et gérer les traductions des exercies des tâches. Weblate est une application web permettant à n'importe qui d'effectuer les traducitons des exercies en toute simplicité même sans conaissances en informatique. 
 
 ## Fonctionnement
 Weblate `pull` les changements (des nouveaux Strings dans les fichiers Java par exemple) sur le git et `push` les traductions effectuées par les traducteurs sur le git au bon endroit à l'aide de scripts. 
