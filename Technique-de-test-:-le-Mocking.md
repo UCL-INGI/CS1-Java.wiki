@@ -1,7 +1,7 @@
 # Le *mocking*
 
 ## Qu'est-ce que le *mocking*
-Le *mocking* est un ensemble de technique, d'API, qui vont permettre de contrôler le comportement d'un objet que l'on veut tester. On peut traduire le verbe anglais *to mock* par imiter, copier. On va donc utiliser le *mocking* pour copier, voir changer le comportement d'un objet et ainsi pouvoir faire des test dessus. On pourra par exemple vérifier l'appel de certains méthodes, forcer la valeur de retour d'une fonction ou encore lancer une exception lorsqu'une méthode est appelée.
+Le *mocking* est un ensemble de technique, d'API, qui vont permettre de contrôler le comportement d'un objet que l'on veut tester. On peut traduire le verbe anglais *to mock* par imiter, copier. On va donc utiliser le *mocking* pour copier, voir changer le comportement d'un objet et ainsi pouvoir faire des test dessus. On pourra par exemple vérifier l'appel de certaines méthodes, forcer la valeur de retour d'une fonction ou encore lancer une exception lorsqu'une méthode est appelée.
 
 ## Mockito
 L'API que nous avons décider d'utiliser est [Mockito](http://site.mockito.org/). Cette librairie permet de faire la plupart des choses dont nous avons besoin. Cependant, parfois nous devons faire des choses qui sont [limitée chez Mockito](https://github.com/mockito/mockito/wiki/FAQ). Lorsque nous devrons contourner ces limitations, nous utiliserons [PowerMock](https://github.com/powermock/powermock).
