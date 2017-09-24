@@ -3,6 +3,7 @@ Bienvenue sur le Wiki des exercices INGInious d'introduction à Java. Ce wiki co
 Voici la table des matières: 
 
 * [[Introduction]]
+* [[Structure des tâches]]
 * [[Suivez le guide]]
 * [[JUnit]]
 * [[Technique de test : le Mocking]]
@@ -10,6 +11,5 @@ Voici la table des matières:
 * [[Rédiger l'énoncé de l'exercice]]
 * [[Publier des exercices]]
 * [[Trucs et astuces]]
-* [[Structure des tâches]]
 * [[Internationalisation des exercices]]
 * [[Mettre à jour les fichiers génériques des tâches]]
