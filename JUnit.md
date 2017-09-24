@@ -13,7 +13,7 @@ javac -cp .:/usr/share/java/junit.jar:/usr/share/java/hamcrest-core.jar MonFichi
 Vous pourrez ensuite exécuter votre programme comme ceci :
 
 ~~~~ {.sourceCode .bash}
-java -cp .:/usr/share/java/junit.jar:/usr/share/hamcrest-core.jar MonFichier1
+java -cp .:/usr/share/java/junit.jar:/usr/share/java/hamcrest-core.jar MonFichier1
 ~~~~
 
 *Notez que les ":" dans les chemins des fichiers .jar permettent d'indiquer à l'option -cp que l'on donne le chemin d'un nouveau fichier .jar contenant une librairie Java. Le "." signifie à l'option -cp qu'il faut aussi chercher des classes dans le dossier courant (sur les systèmes UNIX, le "." signifie "le dossier dans lequel on se trouve actuellement")*
