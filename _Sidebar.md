@@ -1,5 +1,6 @@
 **Table des matières**
 * [[Introduction]]
+* [[Structure des tâches]]
 * [[Suivez le guide]]
 * [[JUnit]]
 * [[Technique de test : le Mocking]]
@@ -7,6 +8,5 @@
 * [[Rédiger l'énoncé de l'exercice]]
 * [[Publier des exercices]]
 * [[Trucs et astuces]]
-* [[Structure des tâches]]
 * [[Internationalisation des exercices]]
 * [[Mettre à jour les fichiers génériques des tâches]]
