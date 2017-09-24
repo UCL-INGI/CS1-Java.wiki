@@ -1,8 +1,8 @@
 **Table des matières**
 * [[Introduction]]
 * [[Structure des tâches]]
-* [[Suivez le guide]]
 * [[JUnit]]
+* [[Suivez le guide]]
 * [[Technique de test : le Mocking]]
 * [[Conventions utilisées]]
 * [[Rédiger l'énoncé de l'exercice]]
