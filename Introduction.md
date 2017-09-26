@@ -1,7 +1,7 @@
 Introduction
 ============
 
-Ce manuel vous permettra de comprendre de quelle manière ont été rédigés les exercices sur INGInious et comment vous pourrez en soumettre de nouveau vous-même. En plus de contribuer à un projet Open Source, publier un exercice sur INGInious constitue un excellent entraînement, non seulement en Java, mais aussi dans la maîtrise de différents outils informatiques qui vous seront certainement utiles par la suite.
+Ce manuel vous permettra de comprendre de quelle manière ont été rédigés les exercices sur `INGInious <https://www.inginious.org>`_ et comment vous pourrez en soumettre de nouveaux vous-même. En plus de contribuer à un projet Open Source, publier un exercice sur INGInious constitue un excellent entraînement, non seulement en Java, mais aussi dans la maîtrise de différents outils informatiques qui vous seront certainement utiles par la suite.
 
 Pour corriger un exercice, INGInious va démarrer ce que l'on appelle un *container*. Cela correspond à une sous-machine virtuelle, permettant d'exécuter du code, comme sur un ordinateur à part. La correction de l'exercice INGInious se fait donc en récupérant le code écrit par l'étudiant et en l'insérant dans la méthode/classe qu'il a dû compléter. Ensuite, le container exécute le programme Java comme n'importe quel ordinateur. Le programme que le container exécute correspond à la suite de tests qui a été écrite par l'équipe enseignante ou encore par les étudiants qui auront lu ce manuel.
 
