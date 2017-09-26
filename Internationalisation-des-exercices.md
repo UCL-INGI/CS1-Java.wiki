@@ -1,5 +1,5 @@
 # Weblate
-Nous utilisons Weblate (https://weblate.info.ucl.ac.be) pour la effectuer et gérer les traductions des exercies des tâches. Weblate est une application web permettant à n'importe qui d'effectuer les traducitons des exercies en toute simplicité même sans conaissances en informatique. 
+Nous utilisons Weblate (https://weblate.info.ucl.ac.be) pour gérer les traductions des exercices des tâches. Weblate est une application web permettant à n'importe qui d'effectuer les traductions des exercices en toute simplicité même sans conaissances en informatique. 
 
 ## Fonctionnement
 Weblate `pull` les changements (des nouveaux Strings dans les fichiers Java par exemple) sur le git et `push` les traductions effectuées par les traducteurs sur le git au bon endroit à l'aide de scripts. 
@@ -8,7 +8,7 @@ Weblate `pull` les changements (des nouveaux Strings dans les fichiers Java par 
 A l'heure actuelle  (14 septembre 2017), l'opération `pull` est manuelle et demande à un administrateur d'appuyer sur un bouton pour effectuer l'opération. Quand le repo sera disponible sur GitHub, il serait bien de configurer l'intégration entre GitHub et Weblate : https://docs.weblate.org/en/latest/admin/continuous.html#automatically-receiving-changes-from-github.
 
 ### Push
-L'opération `push` est automatique en fonction de certaines conditions. Ces conditions sont repris dans la documentation de Weblate : https://docs.weblate.org/en/latest/admin/continuous.html#lazy-commits. Ces conditions sont : 	
+L'opération `push` est automatique en fonction de certaines conditions. Ces conditions sont reprises dans la documentation de Weblate : https://docs.weblate.org/en/latest/admin/continuous.html#lazy-commits. Ces conditions sont : 	
 * somebody else works on the translation
 * merge from upstream occurs
 * import of translation happens
@@ -18,7 +18,7 @@ L'opération `push` est automatique en fonction de certaines conditions. Ces con
 L'opération peut aussi être effectuée manuellement par un administrateur.
 
 ### Intervention manuelle
-Si vous disposez d'un acces administrateur sur le projet INGInious de Weblate, rendez vous sur https://weblate.info.ucl.ac.be/projects/inginious/#repository pour voir l'état du référentiel. 
+Si vous disposez d'un accès administrateur sur le projet INGInious de Weblate, rendez vous sur https://weblate.info.ucl.ac.be/projects/inginious/#repository pour voir l'état du référentiel. 
 Les boutons qui nous intéressent sont :
 * `Récupérer` pour effectuer un `pull`.
 * `Envoyer` pour effectuer un `push`.
